@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Welcome to the Koala Site - Learn about koalas and their conservation">
+    <meta name="author" content="Leanna Cunningham">
+    <!-- This is the home page of the Koala Site -->
+    <title>Koala Site - Home</title>
+</head>
+<body>
+    <!-- Banner and Logo -->
+    <img src="images/banner.jpg" alt="Koala Site Banner">
+    <img src="images/koala_logo.svg" alt="Koala Site Logo">
+
+    <header id="top">
+        <h1>Welcome to the Koala Site</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About Koalas</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="adoption.html">Adoption</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Discover the Fascinating World of Koalas</h2>
+            <p>Koalas are amazing marsupials native to Australia. They are known for their cute appearance, fluffy ears, and gentle nature. This website is dedicated to sharing information about these wonderful creatures.</p>
+            <p>Explore the pages to learn more about koala habitats, behavior, conservation efforts, and how you can help protect these endangered animals.</p>
+        </section>
+
+        <section>
+            <img src="images/koala-adorable.jpg" alt="Adorable koala perched on tree branch" width="400">
+        </section>
+
+        <section>
+            <h2>Watch Koalas in Action</h2>
+            <video width="400" controls>
+                <source src="images/koalas-relaxing.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Koala Site. All rights reserved.</p>
+        <p><a href="#top">Back to Top</a></p>
+    </footer>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about koalas - their characteristics, habitat, and behavior">
+    <meta name="author" content="Leanna Cunningham">
+    <!-- This is the about page with information about koalas -->
+    <title>Koala Site - About Koalas</title>
+</head>
+<body>
+    <!-- Banner and Logo -->
+    <img src="images/banner.jpg" alt="Koala Site Banner">
+    <img src="images/koala_logo.svg" alt="Koala Site Logo">
+
+    <header id="top">
+        <h1>About Koalas</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About Koalas</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="adoption.html">Adoption</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Koala Characteristics</h2>
+            <p>Koalas are medium-sized marsupials that typically weigh between 4 to 15 kilograms. They have a stocky body, large round ears, and a black nose.</p>
+            <p>Key features of koalas include:</p>
+            <ul>
+                <li>Strong limbs for climbing trees</li>
+                <li>Sharp claws for gripping branches</li>
+                <li>Excellent sense of smell to select eucalyptus leaves</li>
+                <li>Dense fur for protection from temperature changes</li>
+            </ul>
+            <img src="images/koala-closeup.jpg" alt="Close-up of a koala" width="400">
+        </section>
+
+        <section>
+            <h2>Habitat and Diet</h2>
+            <p>Koalas live in the eucalyptus forests of eastern Australia. They spend most of their time in trees, where they find their primary food source: <strong>eucalyptus leaves</strong>.</p>
+            <p>Koalas are very selective eaters and will only consume leaves from certain eucalyptus species. They have a specialized digestive system that helps them break down these toxic leaves safely.</p>
+        </section>
+
+        <section>
+            <h2>Behavior and Lifestyle</h2>
+            <p>Koalas are primarily <em>nocturnal</em> animals, meaning they are most active during the night. During the day, they rest and sleep for up to 22 hours!</p>
+            <p>These solitary creatures communicate with each other through vocalizations. Male koalas make loud bellowing calls, especially during breeding season.</p>
+            <video width="400" controls>
+                <source src="images/koalas-relaxing.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </section>
+
+        <section>
+            <h2>Conservation Efforts</h2>
+            <p>Koalas face many threats in the modern world. <a href="https://www.savethekoala.com/donate/" target="_blank">Donating to the Koala Foundation</a> helps support critical conservation and research initiatives.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Koala Site. All rights reserved.</p>
+        <p><a href="#top">Back to Top</a></p>
+    </footer>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Frequently asked questions about koalas">
+    <meta name="author" content="Leanna Cunningham">
+    <!-- This is the FAQ page with common questions and answers about koalas -->
+    <title>Koala Site - FAQ</title>
+</head>
+<body>
+    <!-- Banner and Logo -->
+    <img src="images/banner.jpg" alt="Koala Site Banner">
+    <img src="images/koala_logo.svg" alt="Koala Site Logo">
+
+    <header id="top">
+        <h1>Frequently Asked Questions</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About Koalas</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="adoption.html">Adoption</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Common Questions About Koalas</h2>
+            <ul>
+                <li>
+                    <p><em>Are koalas bears?</em></p>
+                    <p>No, koalas are not bears. They are marsupials, which means they carry their young in a pouch. They are more closely related to kangaroos and wombats.</p>
+                </li>
+                <li>
+                    <p><em>Why do koalas sleep so much?</em></p>
+                    <p>Koalas sleep up to 22 hours a day to conserve energy. Their eucalyptus leaf diet provides very little nutrition, so they rest to maintain their energy levels.</p>
+                </li>
+                <li>
+                    <p><em>What threats do koalas face?</em></p>
+                    <p>Koalas face threats including habitat loss, disease, climate change, and bushfires. They are currently listed as vulnerable to extinction in many parts of Australia.</p>
+                </li>
+                <li>
+                    <p><em>How long do koalas live?</em></p>
+                    <p>In the wild, koalas typically live 10-12 years. In captivity, they can live longer, up to 18 years or more.</p>
+                </li>
+                <li>
+                    <p><em>What can I do to help koalas?</em></p>
+                    <p>You can help by supporting conservation organizations, reducing your carbon footprint, and raising awareness about koala protection efforts.</p>
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <img src="images/koala-resting.jpg" alt="Cozy koala resting in natural habitat" width="400">
+        </section>
+
+        <section>
+            <h2>Watch Koalas in Their Natural Habitat</h2>
+            <video width="400" controls>
+                <source src="images/koalas-relaxing.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </section>
+
+        <section>
+            <h2>Additional Resources</h2>
+            <p><a href="koala_fact_sheet.pdf" target="_blank">Koala Fact Sheet PDF</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Koala Site. All rights reserved.</p>
+        <p><a href="#top">Back to Top</a></p>
+    </footer>
+</body>
+</html>
